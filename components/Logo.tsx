@@ -14,9 +14,8 @@ const Logo: React.FC<LogoProps> = ({ className = '', variant = 'header', theme =
         <div className={`flex flex-col items-center justify-center select-none ${className}`}>
             {/* Main EAGLE Text - Stencil/Military Style */}
             <h1
-                className="font-['Black_Ops_One'] text-[#C0392B] leading-none tracking-wider text-center"
+                className={`font-['Black_Ops_One'] text-[#C0392B] leading-none tracking-wider text-center ${isHeader ? 'text-4xl md:text-5xl' : 'text-5xl md:text-6xl'}`}
                 style={{
-                    fontSize: isHeader ? '2.5rem' : '3rem',
                     textShadow: '2px 2px 0px rgba(0,0,0,0.1)'
                 }}
             >
@@ -25,9 +24,8 @@ const Logo: React.FC<LogoProps> = ({ className = '', variant = 'header', theme =
 
             {/* Subtitle TECHNOFAB LLP */}
             <div
-                className={`${subtitleColor} font-bold sans-serif uppercase tracking-[0.2em] text-center w-full flex justify-between`}
+                className={`${subtitleColor} font-bold sans-serif uppercase tracking-[0.2em] text-center w-full flex justify-center gap-2 md:gap-3 ${isHeader ? 'text-[0.6rem] md:text-[0.75rem]' : 'text-[0.7rem] md:text-[0.9rem]'}`}
                 style={{
-                    fontSize: isHeader ? '0.65rem' : '0.8rem',
                     marginTop: '-0.2rem'
                 }}
             >

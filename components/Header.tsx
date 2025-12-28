@@ -29,7 +29,7 @@ const Header: React.FC<HeaderProps> = ({ scrolled }) => {
         <Link
           to="/"
           aria-label="Eagle Technofab Home"
-          className="group flex items-center space-x-3 focus:outline-none"
+          className="group flex items-center space-x-3 focus:outline-none z-50 relative shrink-0"
         >
           <motion.div
             whileHover={{ scale: 1.02 }}
