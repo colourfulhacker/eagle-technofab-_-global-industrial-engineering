@@ -3,10 +3,12 @@ import React from 'react';
 interface LogoProps {
     className?: string;
     variant?: 'header' | 'footer';
+    theme?: 'light' | 'dark';
 }
 
-const Logo: React.FC<LogoProps> = ({ className = '', variant = 'header' }) => {
+const Logo: React.FC<LogoProps> = ({ className = '', variant = 'header', theme = 'light' }) => {
     const isHeader = variant === 'header';
+    const subtitleColor = theme === 'dark' ? 'text-white' : 'text-[#1e3a8a]';
 
     return (
         <div className={`flex flex-col items-center justify-center select-none ${className}`}>
@@ -23,7 +25,7 @@ const Logo: React.FC<LogoProps> = ({ className = '', variant = 'header' }) => {
 
             {/* Subtitle TECHNOFAB LLP */}
             <div
-                className="text-[#1e3a8a] font-bold sans-serif uppercase tracking-[0.2em] text-center w-full flex justify-between"
+                className={`${subtitleColor} font-bold sans-serif uppercase tracking-[0.2em] text-center w-full flex justify-between`}
                 style={{
                     fontSize: isHeader ? '0.65rem' : '0.8rem',
                     marginTop: '-0.2rem'

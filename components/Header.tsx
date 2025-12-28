@@ -34,7 +34,10 @@ const Header: React.FC<HeaderProps> = ({ scrolled }) => {
           <motion.div
             whileHover={{ scale: 1.02 }}
           >
-            <Logo variant="header" />
+            <Logo
+              variant="header"
+              theme={scrolled || activePage !== 'home' ? 'light' : 'dark'}
+            />
           </motion.div>
         </Link>
 

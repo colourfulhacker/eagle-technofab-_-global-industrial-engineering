@@ -13,7 +13,7 @@ const Footer: React.FC = () => {
           <div className="space-y-10">
             <div className="flex flex-col">
               <div className="inline-block w-fit mb-2">
-                <Logo variant="footer" />
+                <Logo variant="footer" theme="dark" />
               </div>
               <span className="text-[10px] uppercase tracking-[0.5em] font-bold text-blue-500 mt-2">
                 Engineering Legacy Since 1974
