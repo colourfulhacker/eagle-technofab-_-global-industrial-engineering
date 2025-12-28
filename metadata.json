@@ -1,0 +1,8 @@
+
+{
+  "name": "Eagle Technofab | Global Industrial Engineering",
+  "description": "Leading manufacturer of E.O.T. Cranes up to 400T and Precision Weighing Systems since 1974. ISO 9001:2015 and ISO 45001:2018 certified excellence for India's corporate giants.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
