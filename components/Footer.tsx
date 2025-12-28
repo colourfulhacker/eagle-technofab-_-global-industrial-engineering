@@ -1,5 +1,6 @@
 
 import React from 'react';
+import Logo from './Logo';
 
 const Footer: React.FC = () => {
   return (
@@ -11,8 +12,8 @@ const Footer: React.FC = () => {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-20 mb-32">
           <div className="space-y-10">
             <div className="flex flex-col">
-              <div className="bg-white px-4 py-2 rounded-lg inline-block w-fit">
-                <img src="/logo.png" alt="Eagle Technofab LLP" className="h-12 w-auto object-contain" />
+              <div className="inline-block w-fit mb-2">
+                <Logo variant="footer" />
               </div>
               <span className="text-[10px] uppercase tracking-[0.5em] font-bold text-blue-500 mt-2">
                 Engineering Legacy Since 1974

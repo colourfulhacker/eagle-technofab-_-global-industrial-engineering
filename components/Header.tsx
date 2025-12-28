@@ -2,6 +2,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Link, useLocation } from 'react-router-dom';
+import Logo from './Logo';
 
 interface HeaderProps {
   scrolled: boolean;
@@ -32,9 +33,8 @@ const Header: React.FC<HeaderProps> = ({ scrolled }) => {
         >
           <motion.div
             whileHover={{ scale: 1.02 }}
-            className="bg-white px-3 py-1.5 rounded-lg shadow-sm"
           >
-            <img src="/logo.png" alt="Eagle Technofab LLP" className="h-10 w-auto object-contain" />
+            <Logo variant="header" />
           </motion.div>
         </Link>
 
@@ -55,8 +55,8 @@ const Header: React.FC<HeaderProps> = ({ scrolled }) => {
           <Link
             to="/contact"
             className={`px-8 py-3 rounded-full text-[10px] font-black uppercase tracking-[0.2em] transition-all duration-500 active:scale-95 ${scrolled || activePage !== 'home'
-                ? 'bg-slate-950 text-white hover:bg-blue-600 shadow-xl shadow-slate-950/10'
-                : 'bg-white text-slate-950 hover:bg-blue-50 shadow-xl shadow-black/20'
+              ? 'bg-slate-950 text-white hover:bg-blue-600 shadow-xl shadow-slate-950/10'
+              : 'bg-white text-slate-950 hover:bg-blue-50 shadow-xl shadow-black/20'
               }`}
           >
             Get Expert Help
